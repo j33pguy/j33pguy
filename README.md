@@ -9,7 +9,7 @@ Most of them began with "wait, why is this manual?" and escalated. The one
 that escalated furthest became [MAGI](https://github.com/j33pguy/magi).
 
 Two operating rules. If I've done a thing by hand three times, I owe myself a
-CLI for it. And I'd rather understand *why* something works than just get it
+tool for it. And I'd rather understand *why* something works than just get it
 working today — small and weird this month beats big and polished never.
 
 ## Why "j33pguy"?
@@ -17,7 +17,7 @@ working today — small and weird this month beats big and polished never.
 No Jeep in the driveway these days. The handle comes from my first one — the
 thing that taught me to follow a trail just to see where it goes. The vehicle
 went; the instinct didn't. Everything below is that instinct, pointed at
-software.
+software and hardware.
 
 ## Why does every AI session start from zero?
 
