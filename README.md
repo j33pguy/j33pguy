@@ -37,7 +37,7 @@ sessions, machines, and providers.
 - Knowledge graph with behavioral pattern detection
 - Speaks MCP, gRPC, REST, and ships a web UI
 
-[getmagi.dev](https://getmagi.dev) · [Wiki](https://github.com/j33pguy/magi/wiki)
+[Repo](https://github.com/j33pguy/magi) · [Wiki](https://github.com/j33pguy/magi/wiki)
 
 Which opened the next hole: memory that survives is memory that can drift.
 **[magi-sync](https://github.com/j33pguy/magi-sync)** keeps it consistent
